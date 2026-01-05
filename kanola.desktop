@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Kanola
+Comment=KDE MPD client
+Exec=kanola
+Terminal=false
+Type=Application
+Icon=kanola
+Categories=KDE;Application;AudioVideo;Player;
+StartupNotify=true
+Version=0.9.4
+Encoding=UTF-8
+
